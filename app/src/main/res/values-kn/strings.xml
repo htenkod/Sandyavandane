@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಸಂಧ್ಯಾವಂದನೆ</string>
+    <string name="label_select_language">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kannada">ಕನ್ನಡ</string>
+    <string name="loading_voices">ಧ್ವನಿಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
+
+
+    <!-- Ayana -->
+    <string name="uttarayana">ಉತ್ತರಾಯಣ</string>
+    <string name="dakshinayana">ದಕ್ಷಿಣಾಯನ</string>
+
+    <!-- Ritu -->
+    <string name="vasant">ವಸಂತ</string>
+    <string name="grishma">ಗ್ರೀಷ್ಮ</string>
+    <string name="varsha">ವರ್ಷ</string>
+    <string name="sharad">ಶರದ್</string>
+    <string name="hemanta">ಹೇಮಂತ</string>
+    <string name="shishira">ಶಿಶಿರ</string>
+
+
+    <!-- Paksha -->
+    <string name="shukla">ಶುಕ್ಲ ಪಕ್ಷೆ</string>
+    <string name="krishna">ಕೃಷ್ಣ ಪಕ್ಷೆ</string>
+
+    <string name="chaitra">ಚೈತ್ರ</string>
+    <string name="vaishakha">ವೈಶಾಖ</string>
+    <string name="jyeshtha">ಜ್ಯೇಷ್ಠ</string>
+    <string name="ashadha">ಆಷಾಢ</string>
+    <string name="shravana">ಶ್ರಾವಣ</string>
+    <string name="bhadrapada">ಭಾದ್ರಪದ</string>
+    <string name="ashwayuja">ಆಶ್ವಯುಜ</string>
+    <string name="kartika">ಕಾರ್ತಿಕ</string>
+    <string name="margashirsha">ಮಾರ್ಗಶಿರ</string>
+    <string name="pushya">ಪುಷ್ಯ</string>
+    <string name="magha">ಮಾಘ</string>
+    <string name="phalguna">ಫಾಲ್ಗುಣ</string>
+
+    <!-- Weekdays (Vara) -->
+    <string name="raviwara">ಭಾನುವಾಸರೇ</string>
+    <string name="somawara">ಸೋಮವಾಸರೇ</string>
+    <string name="mangalawara">ಮಂಗಳವಾಸರೇ</string>
+    <string name="bhudawara">ಬುಧವಾಸರೇ</string>
+    <string name="guruwara">ಗುರುವಾಸರೇ</string>
+    <string name="shukrawara">ಶುಕ್ರವಾಸರೇ</string>
+    <string name="shaniwara">ಶನಿವಾಸರೇ</string>
+
+    <string name="padya">ಪಾಡ್ಯ</string>
+    <string name="bidige">ಬಿದಿಗೆ</string>
+    <string name="tadige">ತದಿಗೆ</string>
+    <string name="chaturthi">ಚೌತಿ/ಚತುರ್ಥಿ</string>
+    <string name="panchami">ಪಂಚಮಿ</string>
+    <string name="shashti">ಷಷ್ಠಿ</string>
+    <string name="saptami">ಸಪ್ತಮಿ</string>
+    <string name="ashtami">ಅಷ್ಟಮಿ</string>
+    <string name="navami">ನವಮಿ</string>
+    <string name="dashami">ದಶಮಿ</string>
+    <string name="ekadashi">ಏಕಾದಶಿ</string>
+    <string name="dwadashi">ದ್ವಾದಶಿ</string>
+    <string name="trayodashi">ತ್ರಯೋದಶಿ</string>
+    <string name="chaturdashi">ಚತುರ್ದಶಿ</string>
+    <string name="amavasya">ಅಮಾವಾಸ್ಯೆ</string>
+    <string name="purnima">ಹುಣ್ಣಿಮೆ</string>
+
+    <!-- Samvatsaras -->
+    <string name="prabhava">ಪ್ರಭವ</string>
+    <string name="vibhava">ವಿಭವ</string>
+    <string name="shukla_sam">ಶುಕ್ಲ</string>
+    <string name="pramoda">ಪ್ರಮೋದ</string>
+    <string name="prajapathi">ಪ್ರಜಾಪತಿ</string>
+    <string name="angira">ಅಂಗಿರಸ</string>
+    <string name="shrimukha">ಶ್ರೀಮುಖ</string>
+    <string name="bhava">ಭವ</string>
+    <string name="yuva">ಯುವ</string>
+    <string name="dhata">ಧಾತೃ</string>
+    <string name="ishvara">ಈಶ್ವರ</string>
+    <string name="bahudhanya">ಬಹುಧಾನ್ಯ</string>
+    <string name="pramathi">ಪ್ರಮಾಥಿ</string>
+    <string name="vikrama">ವಿಕ್ರಮ</string>
+    <string name="vishu">ವೃಷ</string>
+    <string name="chitrabanu">ಚಿತ್ರಭಾನು</string>
+    <string name="svabanu">ಸ್ವಭಾನು</string>
+    <string name="tarana">ತಾರಣ</string>
+    <string name="parthiva">ಪಾರ್ಥಿವ</string>
+    <string name="vyaya">ವ್ಯಯ</string>
+    <string name="sarvajitu">ಸರ್ವಜಿತ್ತು</string>
+    <string name="sarvadhari">ಸರ್ವಧಾರಿ</string>
+    <string name="virodhi">ವಿರೋಧಿ</string>
+    <string name="vikruti">ವಿಕೃತಿ</string>
+    <string name="khara">ಖರ</string>
+    <string name="nandana">ನಂದನ</string>
+    <string name="vijaya">ವಿಜಯ</string>
+    <string name="jaya">ಜಯ</string>
+    <string name="manmatha">ಮನ್ಮಥ</string>
+    <string name="durmukhi">ದುರ್ಮುಖಿ</string>
+    <string name="hevilambi">ಹೇವಿಳಂಬಿ</string>
+    <string name="vilambi">ವಿಳಂಬಿ</string>
+    <string name="vikari">ವಿಕಾರಿ</string>
+    <string name="sharvari">ಶಾರ್ವರಿ</string>
+    <string name="plava">ಪ್ಲವ</string>
+    <string name="shubhakrutu">ಶುಭಕೃತು</string>
+    <string name="shobhakrutu">ಶೋಭಕೃತು</string>
+    <string name="krodhi">ಕ್ರೋಧಿ</string>
+    <string name="vishwavasu">ವಿಶ್ವಾವಸು</string>
+    <string name="parabhava">ಪರಾಭವ</string>
+    <string name="pramadi">ಪ್ರಮಾದಿಚ</string>
+    <string name="ananda">ಆನಂದ</string>
+    <string name="rakshasa">ರಾಕ್ಷಸ</string>
+    <string name="nala">ನಳ</string>
+    <string name="pingala">ಪಿಂಗಲ</string>
+    <string name="kalayukti">ಕಾಳಯುಕ್ತಿ</string>
+    <string name="siddharthi">ಸಿದ್ಧಾರ್ಥಿ</string>
+    <string name="roudri">ರೌದ್ರಿ</string>
+    <string name="durmati">ದುರ್ಮತಿ</string>
+    <string name="dundubhi">ದುಂದುಭಿ</string>
+    <string name="rudhirodgari">ರುಧಿರೋದ್ಗಾರಿ</string>
+    <string name="raktakshi">ರಕ್ತಾಕ್ಷಿ</string>
+    <string name="krodhana">ಕ್ರೋಧನ</string>
+    <string name="akshaya">ಅಕ್ಷಯ</string>
+
+    <string name="suryashcha">ಸೂರ್ಯಶ್ಚ</string>
+    <string name="agnishcha">ಅಗ್ನಿಶ್ಚ</string>
+    <string name="aapah">ಆಪಃ</string>
+    <string name="yadrathriya">ಯದ್ರಾತ್ರಿಯಾ</string>
+    <string name="yadahna">ಯದಹ್ನಾ</string>
+    <string name="suryo">ಸೂರ್ಯೋ</string>
+    <string name="sathye">ಸತ್ಯೆ</string>
+    <string name="raathristhadavaLumpaTu">ರಾತ್ರಿಸ್ತದವಲುಂಪತು</string>
+    <string name="ahasthadavaLumpaTu">ಅಹಸ್ತದವಲುಂಪತು</string>
+    <string name="bhaskaraya">ಭಾಸ್ಕರಾಯ</string>
+    <string name="savithrai">ಸಾವಿತ್ರ್ಯೈ</string>
+    <string name="prathaha">ಪ್ರಾತಃ</string>
+    <string name="saayam">ಸಾಯಂ</string>
+
+
+    <!-- Prayer Pages -->
+    <string name="p1">ಆಚಮನೆ:-\nಓಂ ಋಗ್ವೇದಾಯ ಸ್ವಾಹಾ|\nಓಂ ಯಜುರ್ವೇದಾಯ ಸ್ವಾಹಾ|\nಓಂ ಸಾಮವೇದಾಯ ಸ್ವಾಹಾ||\n\nಪ್ರೋಕ್ಷಣೆ:-\nಓಂ ಅಪವಿತ್ರಃ ಪವಿತ್ರೋವಾ|\nಸರ್ವಾವಸ್ಥಾಂಗತೋಪಿವಾ|\nಯಃ ಸ್ಮರೇತ್ ಪುಂಡರೀಕಾಕ್ಷಂ|\nಸಬಾಹ್ಯಾಭ್ಯಂತರ ಶುಚಿಃ||</string>
+    <string name="p2">ದ್ವಿರಾಚಮನೆ:-\nಓಂ ಋಗ್ವೇದಾಯ ಸ್ವಾಹಾ|\nಓಂ ಯಜುರ್ವೇದಾಯ ಸ್ವಾಹಾ|\nಓಂ ಸಾಮವೇದಾಯ ಸ್ವಾಹಾ|\n\nಓಂ ಋಗ್ವೇದಾಯ ಸ್ವಾಹಾ|\nಓಂ ಯಜುರ್ವೇದಾಯ ಸ್ವಾಹಾ|\nಓಂ ಸಾಮವೇದಾಯ ಸ್ವಾಹಾ||</string>
+    <string name="p3">ಭಸ್ಮಧಾರಣೆ:-\nಓಂ ತ್ರ್ಯಂಬಕಂ ಯಜಾಮಹೇ|\nಸುಗಂಧಿಂ ಪುಷ್ಟಿವರ್ಧನಂ|\nಉರ್ವಾರುಕಮಿವ ಬಂಧನಾತ್|\nಮೃತ್ಯೋರ್ಮುಕ್ಷೀಯ ಮಾಮೃತಾತ್||</string>
+    <string name="p4">ಪ್ರಣವಸ್ಯ ಪರಬ್ರಹ್ಮ ಋಷಿಃ (ಶಿರಸ್ಸನ್ನು ಮುಟ್ಟಿ)|\nದೈವೀ ಗಾಯತ್ರೀ ಛಂದಃ (ಮುಖವನ್ನು ಮುಟ್ಟಿ)|\nಪರಬ್ರಹ್ಮ ಪರಮಾತ್ಮ ದೇವತಾ (ಹೃದಯವನ್ನು ಮುಟ್ಟಿ)|\nಓಂ ಭೂಃ (ಪಾದಗಳನ್ನು ಮುಟ್ಟಿ)|\nಓಂ ಭುವಃ (ಮಂಡಿಗಳನ್ನು ಮುಟ್ಟಿ)|\nಓಂ ಸ್ವಃ (ತೊಡೆಗಳನ್ನು ಮುಟ್ಟಿ)|\nಓಂ ಮಹಃ (ಹೊಟ್ಟೆಯನ್ನು ಮುಟ್ಟಿ)|\nಓಂ ಜನಃ (ಕಂಠವನ್ನು ಮುಟ್ಟಿ)|\nಓಂ ತಪಃ (ಮುಖವನ್ನು ಮುಟ್ಟಿ)|\nಓಂ ಸತ್ಯಂ (ಶಿರಸ್ಸನ್ನು ಮುಟ್ಟಿ)||</string>
+    <string name="p5">ಪ್ರಾಣಾಯಾಮ (೩ ಬಾರಿ):-\n(ಉಂಗುರದ ಬೆರಳು ಅಥವಾ\nಹೆಬ್ಬೆರಳಿನ ಬೆರಳಿನಿಂದ ಪರ್ಯಾಯವಾಗಿ\nಪ್ರತಿ ಬಾರಿಯೂ ಒಂದು ಮೂಗಿನ\nಹೊಳ್ಳೆಯನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ)\n\nಓಂ ಭೂರ್ಭುವಸ್ಸುವಃ|\nತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ|\nಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ|\nಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್|\nಓಂ ಆಪೋ ಜ್ಯೋತಿರಸೋಮೃತಂ|\nಬ್ರಹ್ಮ ಭೂರ್ಭುವಸ್ಸವರೋಂ||\n</string>
+    <string name="p6">ವಿಷ್ಣೋ ವಿಷ್ಣೋ ರಾಜ್ಞೇಯ|\nಪ್ರವರ್ತಮಾನಸ್ಯ ಅಧ್ಯಬ್ರಹ್ಮಣೇ\nದ್ವಿತೀಯ ಪರಾರ್ಧೇ ಶ್ರೀಹರೇ\n ಶ್ವೇತವರಾಹ ಕಲ್ಪೇ ವೈವಸ್ವತ\nಮನ್ವಂತರೇ ಕಲಿ ಯುಗೇ ಪ್ರಥಮಪಾದೇ|\nಜಂಬೂ ದ್ವೀಪೇ\nಭರತ ಖಂಡೇ ಭರತ ವರ್ಷೇ|\nಮಹಾ ಮೇರೋಃ ದಕ್ಷಿಣ ಪಾರ್ಶ್ವೇ\nಶ್ರೀಮದ್ ಗೋದಾವರ್ಯಾಃ\nದಕ್ಷಿಣ ತೀರೇ ಶಾಲಿವಾಹನ ಶಕೆ\nಬೌದ್ಧಾವತಾರೆ\nಗೋಕರ್ಣ ಮಂಡಲೇ\nಗೋ ರಾಷ್ಟ್ರ ದೇಶೇ\n ಭಾಸ್ಕರ ಕ್ಷೇತ್ರೇ||</string>
+    <string name="p7">ಅಸ್ಮಿನ್ ವರ್ತಮಾನೇ ವ್ಯಾವಹಾರಿಕೇ|\n%1$s ನಾಮ ಸಂವತ್ಸರೇ|\n%2$s\n%3$s ಋತೌ|\n%4$s ಮಾಸೇ|\n%5$s ಪಕ್ಷೇ|\n%6$s ಪುಣ್ಯ ತಿಥೌ|\n%7$s ಏವಂ ಗುಣ ವಿಶೇಷೇಣ|\nವಿಶಿಷ್ಟಾಯಾಂ|\nಅಸ್ಯಾಂ ಶುಭ ತಿಥೌ\nಮಮ ಉಪಾತ್ತ|\nದುರಿತಕ್ಷಯ ದ್ವಾರಾ ಶ್ರೀಪರಮೇಶ್ವರ ಪ್ರೀತ್ಯರ್ಥಂ|\n%8$s ಸಂಧ್ಯಾಂ ಉಪಾಸಿಷ್ಯೇ\n\n(ಒಂದು ಚಮಚ ನೀರು ಬಿಡಿ)||</string>
+    <string name="p8">(ಚಮಚದಲ್ಲಿ ನೀರು ಹಿಡಿದು\nಉಂಗುರದ ಬೆರಳಿನಿಂದ\nನಿಮ್ಮ ಮೇಲೆ ಪ್ರೋಕ್ಷಿಸಿಕೊಳ್ಳಿ)\n\nಓಂ ಆಪೋ ಹಿಷ್ಠಾ ಮಯೋಭುವಃ|\nತಾನ ಊರ್ಜೇ ದಧಾತನ|\nಮಹೇ ರಣಾಯ ಚಕ್ಷಸೇ|\nಯೋವಃ ಶಿವತಮೋರಸಃ|\nತಸ್ಯ ಭಾಜಯತೇಹನಃ|\nಉಶತೀರಿವ ಮಾತರಃ|\nತಸ್ಮಾ ಅರಂಗಮಾಮವೊ|\nಯಸ್ಯ ಕ್ಷಯಾಯ ಜಿನ್ವಥ|\nಆಪೋ ಜನಯಥಾ ಜನಃ||</string>
+    <string name="p9">(ಅಂಗೈಯಲ್ಲಿ ನೀರು ಹಿಡಿದು ಮಂತ್ರ\nಹೇಳಿ ಕೊನೆಯಲ್ಲಿ ಕುಡಿಯಿರಿ)\n\n%1$s ಮಾಮನ್ಯುಶ್ಚ\nಮನ್ಯುಪತಯಶ್ಚ ಮನ್ಯುಕೃತೇಭ್ಯಃ।\nಪಾಪೇಭ್ಯೋ ರಕ್ಷಂತಾಂ|\n%2$s ಪಾಪಮಕಾರ್ಷಂ॥\nಮನಸಾ ವಾಚಾ ಹಸ್ತಾಭ್ಯಾಂ॥\nಪದ್ಭ್ಯಾಮುದರೇಣ ಶಿಶ್ನಾ।\n%3$s|\nಯತ್ ಕಿಂಚ ದುರಿತಂ ಮಯಿ।\nಇದಮಹಂ ಮಾಮಮೃತಯೋನೌ।\n%4$s ಜ್ಯೋತಿಷಿ ಜುಹೋಮಿ ಸ್ವಾಹಾ॥</string>
+    <string name="p10">ಅರ್ಘ್ಯ ಪ್ರದಾನ(೩ ಬಾರಿ):-\n(ಅಂಗೈಯಲ್ಲಿ ನೀರು ಹಿಡಿದು)\n\nಓಂ ಭೂರ್ಭುವಸ್ಸುವಃ|\nತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ|\nಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ|\nಧಿಯೋ ಯೋನಃ ಪ್ರಚೋದಯಾತ್|\nಓಂ ಆಪೋ ಜ್ಯೋತಿರಸೋಮೃತಂ|\nಬ್ರಹ್ಮ ಭೂರ್ಭುವಸ್ಸುವರೋಂ||\nಶ್ರೀ %1$s ನಮಃ ಇದಂ ಅರ್ಘ್ಯಂ||\n\n(ನೀರನ್ನು ಅರ್ಘ್ಯ ಪಾತ್ರೆಗೆ ಬಿಡಿ)</string>
+    <string name="p11">ವಿಶ್ವಾಮಿತ್ರ ಋಷಿಃ|\nಗಾಯತ್ರೀ ಛಂದಃ|\nಸವಿತಾ ದೇವತಾ|\n\nಅಥ ಗಾಯತ್ರೀ\n ಜಪಮಹಂ ಕರಿಷ್ಯೇ||\n\nಜಪ (೧೦೮ ಬಾರಿ):-\nಓಂ ಭೂರ್ಭುವಸ್ಸುವಃ|\nತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ|\nಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ|\nಧಿಯೋ ಯೋನಃ ಪ್ರಚೋದಯಾತ್|</string>
+    <string name="p12">ಅನೇನ ಗಾಯತ್ರೀ ಜಪಕರ್ಮಣಾ\nಶ್ರೀ ಪರಮೇಶ್ವರಃ ಪ್ರೀಯತಾಂ|\n(ಒಂದು ಚಮಚ ನೀರು ಬಿಡಿ)||\n</string>
+    <string name="p13">ಸಾದ್ಯಾ ನಾರಾಯಣ ಋಷಿಃ|\nದೇವೀ ಗಾಯತ್ರೀ ಛಂದಃ|\nಶ್ರೀ ಪರಮಾತ್ಮ ದೇವತಾ|\n\nಅಥ ಅಷ್ಟಾಕ್ಷರೀ\n ಜಪಮಹಂ ಕರಿಷ್ಯೇ||\n\nಜಪ (೨೧೬ ಬಾರಿ):-\nಓಂ ಓಂ ನಮೋ ನಾರಾಯಣಾಯ|\nಓಂ ಓಂ ನಮೋ ನಾರಾಯಣಾಯ|</string>
+    <string name="p14">ಅನೇನ ಅಷ್ಟಾಕ್ಷರೀ ಜಪಕರ್ಮಣಾ\nಶ್ರೀ ಪರಮೇಶ್ವರಃ ಪ್ರೀಯತಾಂ|\n(ಒಂದು ಚಮಚ ನೀರು ಬಿಡಿ)||\n</string>
+    <string name="p15">ವಾಮದೇವ ಋಷಿಃ|\nಪಂಕ್ತೀಶ್ಛಂದಃ|\nಶ್ರೀ ಸದಾಶಿವೋ ದೇವತಾ|\n\nಅಥ ಪಂಚಾಕ್ಷರೀ ಜಪಮಹಂ ಕರಿಷ್ಯೇ||\nಜಪ (೪೩೨ ಬಾರಿ):-\nಓಂ ನಮಃ ಶಿವಾಯ|\nಓಂ ನಮಃ ಶಿವಾಯ|</string>
+    <string name="p16">ಅನೇನ ಪಂಚಾಕ್ಷರೀ ಜಪಕರ್ಮಣಾ\nಶ್ರೀ ಪರಮೇಶ್ವರಃ ಪ್ರೀಯತಾಂ||\n\n(ಒಂದು ಚಮಚ ನೀರು ಬಿಡಿ)||</string>
+    <string name="p17">ಸಂಧ್ಯೋಪಾಸನಾ ಕಾಲೇ ಮಧ್ಯೇ ಮಧ್ಯೇ\nಸ್ವರ ವರ್ಣ ಮಂತ್ರ ತಂತ್ರ\nನ್ಯೂನಾತಿರಿಕ್ತ ಲೋಪ ದೋಷ ಪ್ರಾಯಶ್ಚಿತ್ತಾರ್ಥಂ\nನಾಮತ್ರಯ ಜಪಮಹಂ ಕರಿಷ್ಯೇ||\n</string>
+    <string name="p18">(ಚಮಚದಲ್ಲಿ ನೀರು ಹಿಡಿದು\nಉಂಗುರದ ಬೆರಳಿನಿಂದ\nನೀರನ್ನು ಎರಡು ಕಣ್ಣುಗಳಿಗೆ ಮುಟ್ಟಿಸಿ)\n\nಅಚ್ಯುತಾಯ ನಮಃ|\nಅನಂತಾಯ ನಮಃ|\nಗೋವಿಂದಾಯ ನಮಃ|\nವಿಷ್ಣೋ ವಿಷ್ಣೋ ಸ್ಮರಣ್||\n</string>
+    <string name="p19">ನಮಸ್ಕಾರ:-\nಶ್ರೀಮದ್ ಯಜುಃ ಶಾಖಾ|\nಬೋಧಾಯನ ಸೂತ್ರಾನ್ವಿತ|\nಕಾಶ್ಯಪ ಗೋತ್ರೋತ್ಪನ್ನಸ್ಯ|\n(ವಟುವಿನ ಹೆಸರು) ಶರ್ಮಣಃ|\nಅಹಮಸ್ಮಿ ಭೋ ಅಭಿವಾದಯೇ|\nಅಹಮಸ್ಮಿ ಭೋ ಅಭಿವಾದಯೇ|\nಅಹಮಸ್ಮಿ ಭೋ ಅಭಿವಾದಯೇ||\n\n(ಎಡಗೈ ಅಲ್ಲಿ ನೆಲವನ್ನು ಮುಟ್ಟಿ, ಬಲಗೈ ಇಂದ ನೆಲ ಮತ್ತೆ ಬಲಗಿವಿಯನ್ನು ಮುಟ್ಟಿ)||\n</string>
+
+</resources>

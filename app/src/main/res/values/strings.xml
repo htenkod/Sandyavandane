@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">Sandyavandane</string>
+    <string name="label_select_language">Select language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kannada">ಕನ್ನಡ</string>
+    <string name="loading_voices">Loading voices...</string>
+
+
+    <!-- Ayana -->
+    <string name="uttarayana">Uttarayana</string>
+    <string name="dakshinayana">Dakshinayana</string>
+
+    <!-- Ritu (Seasons) -->
+    <string name="vasant">Vasantha</string>
+    <string name="grishma">Grishma</string>
+    <string name="varsha">Varsha</string>
+    <string name="sharad">Sharad</string>
+    <string name="hemanta">Hemanta</string>
+    <string name="shishira">Shishira</string>
+
+    <!-- Paksha -->
+    <string name="shukla">Shukla pakshe</string>
+    <string name="krishna">Krishna pakshe</string>
+
+    <string name="chaitra">Chaitra</string>
+    <string name="vaishakha">Vaishakha</string>
+    <string name="jyeshtha">Jyeshtha</string>
+    <string name="ashadha">Ashadha</string>
+    <string name="shravana">Shravana</string>
+    <string name="bhadrapada">Bhadrapada</string>
+    <string name="ashwayuja">Ashwayuja</string>
+    <string name="kartika">Kartika</string>
+    <string name="margashirsha">Margashirsha</string>
+    <string name="pushya">Pushya</string>
+    <string name="magha">Magha</string>
+    <string name="phalguna">Phalguna</string>
+
+    <!-- Weekdays (Vara) -->
+    <string name="raviwara">Bhanuvasare</string>
+    <string name="somawara">Somavasare</string>
+    <string name="mangalawara">Mangalavasare</string>
+    <string name="bhudawara">Bhudavasare</string>
+    <string name="guruwara">Guruvasare</string>
+    <string name="shukrawara">Shukravasare</string>
+    <string name="shaniwara">Shanivasare</string>
+
+    <string name="padya">Padya</string>
+    <string name="bidige">Bidige</string>
+    <string name="tadige">Tadige</string>
+    <string name="chaturthi">Chaturthi</string>
+    <string name="panchami">Panchami</string>
+    <string name="shashti">Shashti</string>
+    <string name="saptami">Saptami</string>
+    <string name="ashtami">Ashtami</string>
+    <string name="navami">Navami</string>
+    <string name="dashami">Dashami</string>
+    <string name="ekadashi">Ekadashi</string>
+    <string name="dwadashi">Dwadashi</string>
+    <string name="trayodashi">Trayodashi</string>
+    <string name="chaturdashi">Chaturdashi</string>
+    <string name="amavasya">Amavasya</string>
+    <string name="purnima">Hunnime</string>
+
+    <!-- Common Samvatsaras (Add as needed from the 60 names) -->
+    <string name="prabhava">Prabhava</string>
+    <string name="vibhava">Vibhava</string>
+    <string name="shukla_sam">Shukla</string>
+    <string name="pramoda">Pramoda</string>
+    <string name="prajapathi">Prajapathi</string>
+    <string name="angira">Angira</string>
+    <string name="shrimukha">Shrimukha</string>
+    <string name="bhava">Bhava</string>
+    <string name="yuva">Yuva</string>
+    <string name="dhata">Dhata</string>
+    <string name="ishvara">Ishvara</string>
+    <string name="bahudhanya">Bahudhanya</string>
+    <string name="pramathi">Pramathi</string>
+    <string name="vikrama">Vikrama</string>
+    <string name="vishu">Vishu</string>
+    <string name="chitrabanu">Chitrabanu</string>
+    <string name="svabanu">Svabanu</string>
+    <string name="tarana">Tarana</string>
+    <string name="parthiva">Parthiva</string>
+    <string name="vyaya">Vyaya</string>
+    <string name="sarvajitu">Sarvajitu</string>
+    <string name="sarvadhari">Sarvadhari</string>
+    <string name="virodhi">Virodhi</string>
+    <string name="vikruti">Vikruti</string>
+    <string name="khara">Khara</string>
+    <string name="nandana">Nandana</string>
+    <string name="vijaya">Vijaya</string>
+    <string name="jaya">Jaya</string>
+    <string name="manmatha">Manmatha</string>
+    <string name="durmukhi">Durmukhi</string>
+    <string name="hevilambi">Hevilambi</string>
+    <string name="vilambi">Vilambi</string>
+    <string name="vikari">Vikari</string>
+    <string name="sharvari">Sharvari</string>
+    <string name="plava">Plava</string>
+    <string name="shubhakrutu">Shubhakrutu</string>
+    <string name="shobhakrutu">Shobhakrutu</string>
+    <string name="krodhi">Krodhi</string>
+    <string name="vishwavasu">Vishwavasu</string>
+    <string name="parabhava">Paraabhava</string>
+    <string name="pramadi">Pramadi</string>
+    <string name="ananda">Ananda</string>
+    <string name="rakshasa">Rakshasa</string>
+    <string name="nala">Nala</string>
+    <string name="pingala">Pingala</string>
+    <string name="kalayukti">Kalayukti</string>
+    <string name="siddharthi">Siddharthi</string>
+    <string name="roudri">Roudri</string>
+    <string name="durmati">Durmati</string>
+    <string name="dundubhi">Dundubhi</string>
+    <string name="rudhirodgari">Rudhirodgari</string>
+    <string name="raktakshi">Raktakshi</string>
+    <string name="krodhana">Krodhana</string>
+    <string name="akshaya">Akshaya</string>
+
+
+    <string name="suryashcha">Suryashcha</string>
+    <string name="agnishcha">Agnishcha</string>
+    <string name="aapah">Aapah</string>
+    <string name="yadrathriya">yadrAtriyA</string>
+    <string name="yadahna">yadahnA</string>
+    <string name="suryo">Suryo</string>
+    <string name="sathye">Sathye</string>
+    <string name="raathristhadavaLumpaTu">raathristhadavaLumpaTu</string>
+    <string name="ahasthadavaLumpaTu">ahasthadavaLumpaTu</string>
+    <string name="bhaskaraya">Bhaskaraya</string>
+    <string name="savithrai">Savithrai</string>
+    <string name="prathaha">Prathaha</string>
+    <string name="saayam">Saayam</string>
+
+    <string name="p1">Aachamane:-\nOm Rughvedaya Swaha|\nOm Yajhurvedya Swaha|\nOm Samavedaya Swaha||\n\nProkshane:-\nOm Apavitraha Pavithraya|\nSarvavasthanaga Thopiva|\nYhasmareth Pundarikaksham|\nSabhabhyantara Shuchihi||</string>
+    <string name="p2">Dwirachamane:-\nOm Rughvedaya Swaha|\nOm Yajhurvedya Swaha|\nOm Samavedaya Swaha|\n\nOm Rughvedaya Swaha|\nOm Yajhurvedya Swaha|\nOm Samavedaya Swaha||</string>
+    <string name="p3">Bhasmadharane:-\nOm Thrayambakam yajamahe|\nSugandhim pushtivardanam|\nUrvaruka miva bhandanath|\nMrutyormukshiya maamruthat||</string>
+    <string name="p4">Pranavasya parabrahma rushihi\n(Touch the head)|\nDaivi gyatri chandaha(touch the face)|\nParabhramha paramaatma\ndevata(touch the heart)|\nOm Bhoohu(Touch the feet)|\nOm Bhuvaha(touch the knee)|\nOm Swaha(touch thighs)|\nOm Mahaha(touch stomach)|\nOm Janaha(touch the throat)|\nOm Tapaha(touch the face)|\nOh gum Satyam(touch the head)||</string>
+    <string name="p5">Pranayama(3 times):-\n(Use ring finger and\nthumb fingers alternatively\nhold one nostril each time)\n\nOm bhurbhuvassvaha|\nThathsaviturvareenyam|\nBhargo devasya dhimahi|\nDhiyo yhonaha prachodayath|\nOm aapo jyothirasomrutham|\nBhramha bhurbhuvassvarhom||</string>
+    <string name="p6">Vishno Vishno Rajneya\nPravartamansya\nAdhyabrhmane\nDwithiya parardhe\nShri hare\nShveta Varaaha kalpe\nVaivasvata manvantare\nKali yuge\nprathama paade\nJambu dviipe\nBharata khande Bharata varshe\nMaha Meroh\nDakshine paarshve\nShreemad Goodavryaha\nDakshina theere\nShalivahana Shake\nBauddhavathare\nGokarna Mandale\nGou rashtra deshe\nBhaskara Kshetre||</string>
+    <string name="p7">Asmin vartamana kale vyavaharike|\n%1$s nama samavatsare|\n%2$s, %3$s rithu|\n%4$s maase|\n%5$s pakshe|\n%6$s mimyaya thitou|\n%7$s yukthayam|\nYevam guna visheshena|\nVishishtayam asyaam|\nShubha tithav, mama vuphatta|\nDhurithakshaya dwara|\nShree parameshvara Pretyartham|\n%8$s sandhyam|\nUpasishye(pour a spoon of water)||</string>
+    <string name="p8">(Hold the water in spoon\nand using ring finger\n and spray water yourself)\n\nOm aapo hishtaa mayobhuvaha|\nTaanavurje dadhatanaha|\nMaheranaya chakshase|\nYovam shivathamorasam|\nTasya bhajayate hanaha|\nUshatiriva maataram|\nThasmaa arangamaamavo|\nYasyakshayaaya jinvatha|\nAapojana yathachanaha||</string>
+    <string name="p9">(Take a spoon of water\nand hold it in right hand palm|\nand close it with the left hand)|\n\n%1$s mA manyuscha\nmanyupatayascha\nmanyukRutebhyaha।\npapebhyo rakShantAm|\n%2$s pApamAharSham॥\nmanasA vAchA hastAbhyAm॥\npadbhyAmudareNa shisna।\n%3$s |\nyat kiMcha duritam mayi।\nidamahaM mAmamrutayonau।\n%4$s jyotiShi juhomi svAhA॥</string>
+    <string name="p10">Argyam(3 Times):-\n(Pour a spoon of water into right palm and hold)\n\nOm bhurbhuvassvaha|\nThathsaviturvareenyam|\n\nBhargo devasya dhimahi|\nDhiyo yhonaha prachodayath|\nOm aapo jyothirasomrutham|\nBhramha bhurbhuvassvarhom||\nShri %1$s namaha idam argyam||\n\n(Offer the water through the cupped palms)</string>
+    <string name="p11">Vishwamithra rushihi|\n Gayathri Chandha|\nSavithaa Devatha|\n\nAthaha Gayathri\n Japamaham karishye||\n\nJapam(108 Times):-\nOm bhurbhuvassvaha|\nThathsaviturvareenyam|\nBhargo devasya dhimahi|\nDhiyo yhonaha prachodayath||</string>
+    <string name="p12">Anenena Gayathri japakarmanaa\nShri parameshwara preeyathaam|\n(Pour a spoon of water)||\n</string>
+    <string name="p13">Sadyaanarayana rushihi|\nDevi Gayatri chandha|\nShri paramathma devatha|\n\nAthaha Ashtakshari\n Japamaham Karishye||\n\nJapam(216 times):-\nOm Om Namo Narayanaya|\nOm Om Namo Narayanaya||</string>
+    <string name="p14">Anenena Ashtakshari japakarmanaa\nShri parameshwara preeyathaam|\n(Pour a spoon of water)||\n</string>
+    <string name="p15">Vamadeva rushihi|\nPankthishchandha|\nShri Sadashivo devatha|\n\nAthaha Panchaakshari Japamaham Karishye||\nJapam(432 times):-\nOm Namha Shivaya|\nOm Namha Shivaya||</string>
+    <string name="p16">Anenena Panchaakshari japakarmanaa\nShri parameshwara preeyathaam\n\n(Pour a spoon of water)||</string>
+    <string name="p17">Sandyopaasana kaale madye madye\nswara varna manthra thanthra\nnyunaathiriktha lopa dosha prahishchartham\nNama thraya japamaham karishye||\n</string>
+    <string name="p18">(Hold the water\n in a spoon and\ndip ring finger in water\n and touch each eyes)\n\nAchyuthaya namaha|\nAnanthaya namaha|\nGovindaya namaha|\nVishno Vishno Smaran||\n</string>
+    <string name="p19">Namaskara:-\nShrimad yadhuh shaka|\nBhodaayana Suthranvitha|\nKashyapa gothrothpanyasya|\n(Vatu Name) Sharmana|\nAham asmi, ahambo abhivadayeth|\nAham asmi, ahambo abhivadayeth|\nAham asmi, ahambo abhivadayeth||\n\n(Left hand touching the floor\nwith right hand touch the floor\nand then ears 3 times)||\n</string>
+</resources>

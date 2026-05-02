@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How to Use"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#7A201A"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- A simple visual icon representing swiping -->
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_menu_directions"
+        android:contentDescription="Swipe Icon"
+        android:tint="#7A201A" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="The default page shows today's panchanga\nSwipe RIGHT to choose the language and swipe LEFT to navigate through the Sandhyavandane steps."
+        android:textSize="18sp"
+        android:gravity="center"
+        android:textColor="#333333"
+        android:layout_marginTop="16dp"
+        android:lineSpacingExtra="4dp"/>
+
+    <Button
+        android:id="@+id/btnGotIt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Got it!"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#7A201A"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

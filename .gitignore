@@ -1,0 +1,41 @@
+# Built objects
+bin/
+gen/
+out/
+build/
+.gradle/
+app/build/
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration (SDK paths, etc.)
+local.properties
+
+# Signing files (Security)
+*.jks
+*.keystore
+*.pk8
+*.pem
+asset_statements.json
+
+# Log files
+*.log
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+*.swp
+*~
+*.bak
+
+# Bundletool / Play Store generated files
+*.apks
+*.aab
