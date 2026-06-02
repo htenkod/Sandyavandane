@@ -885,7 +885,7 @@ class PanchangaPagerAdapter(private val onLanguageSelected: (String) -> Unit) :
                 value == "shishira" -> R.string.shishira
                 value == "chaitra" -> R.string.chaitra
                 value.contains("vaishakha") -> R.string.vaishakha
-                value.contains("jyeshta") -> R.string.jyeshtha
+                value.contains("jyeshtha") -> R.string.jyeshtha
                 value.contains("ashada") -> R.string.ashadha
                 value == "shravana" -> R.string.shravana
                 value == "bhadrapada" -> R.string.bhadrapada
